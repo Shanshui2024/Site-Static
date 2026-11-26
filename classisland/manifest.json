@@ -4,7 +4,7 @@
     "OrganizationName": "SPR-Team",
     "ClassPlanSource": {
         "Value": "https://static.shanshui.site/classisland/data/{id}/ClassPlans.json",
-        "Version": 3
+        "Version": 4
     },
     "TimeLayoutSource": {
         "Value": "https://static.shanshui.site/classisland/data/{id}/TimeLayouts.json",

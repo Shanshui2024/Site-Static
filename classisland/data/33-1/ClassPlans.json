@@ -1457,5 +1457,27 @@
             "IsActive": false
         }
     },
+    "IsOverlayClassPlanEnabled": true,
+    "OverlayClassPlanId": "38e2cdf4-892c-4e90-98bc-596488a109c0",
+    "TempClassPlanId": null,
+    "TempClassPlanSetupTime": "2026-11-27T00:04:07.6040426+08:00",
+    "ClassPlanGroups": {
+        "acaf4ef0-e261-4262-b941-34ea93cb4369": {
+            "Name": "\u9ED8\u8BA4",
+            "IsGlobal": false,
+            "IsActive": false
+        },
+        "00000000-0000-0000-0000-000000000000": {
+            "Name": "\u5168\u5C40\u8BFE\u8868\u7FA4",
+            "IsGlobal": true,
+            "IsActive": false
+        }
+    },
+    "SelectedClassPlanGroupId": "acaf4ef0-e261-4262-b941-34ea93cb4369",
+    "TempClassPlanGroupId": null,
+    "TempClassPlanGroupExpireTime": "2026-11-27T00:02:17.2564848+08:00",
+    "IsTempClassPlanGroupEnabled": false,
+    "TempClassPlanGroupType": 1,
+    "Id": "19000552-3642-4f85-8e80-a0986d5d38f8",
     "Subjects": {}
 }
